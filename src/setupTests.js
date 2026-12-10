@@ -1,6 +1,6 @@
 
 import Enzyme from 'enzyme';
-import EnzymeAdapter from 'enzyme-adapter-react-16';
+import EnzymeAdapter from '@cfaester/enzyme-adapter-react-18';
 
 Enzyme.configure({ adapter: new EnzymeAdapter() });
 

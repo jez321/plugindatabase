@@ -1,5 +1,5 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
 import 'normalize.css';
 import './index.css';
 import {
@@ -16,7 +16,7 @@ import Plugins from './components/Plugins/Plugins';
 import Deals from './components/Deals/Deals';
 import Profile from './components/Profile/Profile';
 
-ReactDOM.render(
+createRoot(document.getElementById('root')).render(
   <Provider store={store}>
     <PersistGate loading={null} persistor={persistor}>
       <BrowserRouter>
@@ -44,7 +44,7 @@ ReactDOM.render(
         </Security>
       </BrowserRouter>
     </PersistGate>
-  </Provider>, document.getElementById('root'),
+  </Provider>,
 );
 
 // If you want your app to work offline and load faster, you can change
