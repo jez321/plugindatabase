@@ -34,13 +34,13 @@ export const Deals = ({
   const [isMounted, setIsMounted] = useState(false);
   const [authenticated, setAuthenticated] = useState(false);
   const isTabletOrMobile = useMedia({ maxWidth: SC.MOBILE_MAX_WIDTH });
-  const [searchChanged] = useDebouncedCallback(
+  const searchChanged = useDebouncedCallback(
     (st) => {
       setSearchTerm(st);
     },
     400,
   );
-  const [sortChanged] = useDebouncedCallback(
+  const sortChanged = useDebouncedCallback(
     (newSortCol, newSortDir) => {
       setSortCol(newSortCol);
       setSortDir(newSortDir);

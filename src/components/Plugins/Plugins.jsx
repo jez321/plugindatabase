@@ -24,7 +24,7 @@ export const PluginsRaw = ({
   const [pluginListType, setPluginListType] = useState('all');
   const [loading, setLoading] = useState(true);
   const [authenticated, setAuthenticated] = useState(false);
-  const [searchChanged] = useDebouncedCallback(
+  const searchChanged = useDebouncedCallback(
     (st) => {
       setSearchTerm(st);
     },
